@@ -4,6 +4,9 @@
   "onboarding": false,
   "requireConfig": "optional",
   "platformAutomerge": false,
+  "gitIgnoredAuthors": [
+    "114827586+autofix-ci[bot]@https://github.com"
+  ],
   "minimumReleaseAge": "3 days",
   "prConcurrentLimit": 5,
   "lockFileMaintenance": {
