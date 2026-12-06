@@ -3,6 +3,7 @@
   "extends": ["config:recommended"],
   "onboarding": false,
   "requireConfig": "optional",
+  "cloneSubmodules": true,
   "platformAutomerge": false,
   "gitIgnoredAuthors": [
     "114827586+autofix-ci[bot]@https://github.com"
